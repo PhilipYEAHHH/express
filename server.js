@@ -11,6 +11,14 @@ app.get("/about", (req, res) => {
     res.send("This is the about web servers");
 });
 
+app.get("/hello/:name", (req, res) => {
+    res.send(`hello, ${req.params.name}`
+)});
+
+app.get("/product/:id", (req, res) => {
+    res.send(`You are looking for ${req.params.id}`)
+})
+
 app.get("/users", (req, res) => {
     res.send("Frank, Leo, Philip, Alex");
 });
